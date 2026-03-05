@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartu Digital - Web Learner</title>
+    <meta name="description" content="Kartu Digital Pribadi">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="card">
+        <header class="header">
+            <div class="image-wrapper">
+                <img src="profile.png" alt="Foto Profil" id="profile-img">
+            </div>
+            <h1 class="name">Ahmad Faisal</h1>
+            <p class="role">Web Learner</p>
+        </header>
+
+        <main>
+            <p class="bio">
+                Halo! Saya adalah seorang pembelajar yang antusias di dunia pengembangan web.
+                Saya senang mengeksplorasi teknologi baru dan mengubah ide-ide kreatif menjadi
+                pengalaman digital yang interaktif dan memukau.
+            </p>
+
+            <a href="links.html" class="btn">
+                Lihat Tautan Saya
+            </a>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; <span id="year"></span> Hak Cipta Dilindungi</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
